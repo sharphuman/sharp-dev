@@ -1,0 +1,19 @@
+# Sharp Suite - Shared Requirements
+# This file should be identical across sharp-dev and sharp-suite
+
+# Core
+streamlit==1.41.1
+requests>=2.31.0
+
+# Authentication
+PyJWT>=2.8.0
+
+# Document Processing
+python-docx>=1.1.0
+PyMuPDF>=1.23.0
+
+# Data
+pandas>=2.0.0
+
+# Utilities
+python-dateutil>=2.8.0
